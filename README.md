@@ -39,4 +39,4 @@ To je moj prvi GitHub repozitorij, nastal kot prvi korak v digitalnem svetu razv
 
 ## ⭐ Hvala za obisk!
 
-Če ti je projekt všeč, mi lahko pustiš zvezdico ⭐ zgoraj desno. Hvala! 
+Če ti je projekt všeč, mi lahko pustiš zvezdico ⭐ zgoraj desno. Hvala!
